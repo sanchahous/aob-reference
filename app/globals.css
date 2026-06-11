@@ -1,0 +1,18 @@
+/* Design tokens — see design-spec.md. The agent builds the UI on these. */
+:root {
+  --bg: #0f1115;
+  --surface: #181b21;
+  --border: #262b33;
+  --accent: #5eead4;
+  --text: #e6e8eb;
+  --muted: #9aa3ad;
+  --radius: 10px;
+  --space: 8px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+}
